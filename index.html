@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mar.i.art Tattoo</title>
+<meta name="description" content="Tatuagens criadas a partir da sua história.">
+<link rel="canonical" href="https://mariartattoo.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mariartattoo.com.br/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Mar.i.art Tattoo">
+<meta property="og:description" content="Tatuagens criadas a partir da sua história.">
+<meta property="og:image" content="https://mariartattoo.com.br/img/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#262b1c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23262b1c'/%3E%3Cpath d='M21 5a11.500 11.500 0 1 0 6 16A10 10 0 0 1 21 5Z' fill='%23ecdcc3'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="img/icone.png">
+<link rel="preload" href="fontes/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position: absolute" aria-hidden="true"><symbol id="estrela" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 8 2.600 11 12 12-9.400 1-11.400 4-12 12-.6-8-2.600-11-12-12 9.400-1 11.400-4 12-12Z"/></symbol></svg>
+
+<!-- O lago: fica parado atrás do site inteiro, então as seções não têm fundo próprio nem emenda. -->
+<div class="agua" aria-hidden="true"><div class="luz"></div><canvas></canvas></div>
+<div class="grao" aria-hidden="true"></div>
+
+<div class="lago">
+
+<!-- Primeira tela -->
+<header class="hero" id="inicio">
+  <nav class="navbar" aria-label="Principal">
+    <div class="nav-lado"><a href="#tatuagens">Tatuagens</a><a href="#artista">Artista</a></div>
+    <img class="gato" src="img/lago/gato-bege.webp" width="372" height="417" alt="">
+    <div class="nav-lado"><a href="#agendar">Agendar horário</a><a href="#duvidas">Dúvidas</a></div>
+  </nav>
+
+  <div class="solto ramo-e" data-f="10" aria-hidden="true"><img src="img/lago/ramo-e.webp" alt=""></div>
+  <div class="solto ramo-d" data-f="10" aria-hidden="true"><img src="img/lago/ramo-d.webp" alt=""></div>
+  <div class="solto carpa-e" data-f="-26" aria-hidden="true"><img src="img/lago/peixe1.webp" alt=""></div>
+  <div class="solto carpa-d" data-f="-26" aria-hidden="true"><img src="img/lago/peixe2.webp" alt=""></div>
+  <svg class="brilho" style="left: 33%; top: 26%; width: 16px; animation-delay: -1s" viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg>
+  <svg class="brilho" style="left: 68%; top: 24%; width: 22px; animation-delay: -3s" viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg>
+  <svg class="brilho" style="left: 62%; top: 82%; width: 14px; animation-delay: -2s" viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg>
+
+  <div class="hero-texto">
+    <img class="lua" src="img/lago/lua.webp" width="600" height="654" alt="">
+    <h1 class="marca" aria-label="Mar.i.art Tattoo">MAR.I.ART<small>TATTOO</small></h1>
+    <p class="subtitulo">Tatuagens criadas a partir da sua história</p>
+  </div>
+</header>
+
+<!-- Galeria: adaptada da Dynamic Grid Gallery (Originkit), baseada na useLayouts (uselayouts.com), licença MIT.
+     As 12 fotos são recortes 3:5; --foco é o ponto que a prévia mostra. -->
+<section class="galeria" id="tatuagens" aria-labelledby="galeria-titulo">
+  <div class="solto ramo-g" data-f="10" aria-hidden="true"><img src="img/lago/ramo-e.webp" alt=""></div>
+  <div class="solto carpa-g" data-f="-26" aria-hidden="true"><img src="img/lago/peixe1.webp" alt=""></div>
+  <svg class="brilho" style="left: 7%; top: 20%; width: 18px; animation-delay: -2s" viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg>
+  <svg class="brilho" style="left: 94%; top: 24%; width: 14px; animation-delay: -4s" viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg>
+
+  <h2 class="titulo" id="galeria-titulo">Alguns dos meus trabalhos</h2>
+  <div class="fio" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#estrela"/></svg></div>
+  <div class="grade" role="list">
+    <div class="peca" role="listitem" tabindex="0" aria-label="Mulher alada" style="--foco: 53% 25%"><img src="img/galeria/01.webp" alt="Mulher com chifres e asas de morcego tatuada na perna" draggable="false" loading="lazy" decoding="async"></div>
+    <div class="peca" role="listitem" tabindex="0" aria-label="Peixes" style="--foco: 51% 50%"><img src="img/galeria/02.webp" alt="Dois peixes com lua e ramos de folhas tatuados na coxa" draggable="false" loading="lazy" decoding="async"></div>
+    <div class="peca" role="listitem" tabindex="0" aria-label="Bruxa" style="--foco: 46% 44%"><img src="img/galeria/03.webp" alt="Bruxa de chapéu pontudo com um gato no colo, tatuada no antebraço" draggable="false" loading="lazy" decoding="async"></div>
+    <div class="peca" role="listitem" tabindex="0" aria-label="Mandala" style="--foco: 43% 30%"><img src="img/galeria/04.webp" alt="Mandala com pingentes tatuada no ombro" draggable="false" loading="lazy" decoding="async"></div>
+    <div class="peca" role="listitem" tabindex="0" aria-label="Fases da lua" style="--foco: 35% 43%"><img src="img/galeria/05.webp" alt="Fases da lua com estrelas, em linha, tatuadas no antebraço" draggable="false" loading="lazy" decoding="async"></div>
+    <div class="peca" role="listitem" tabindex="0" aria-label="Menina coelho" style="--foco: 42% 58%"><img src="img/galeria/06.webp" alt="Menina com touca de coelho e coleira de espinhos" draggable="false" loading="lazy" decoding="async"></div>
+    <div class="peca" role="listitem" tabindex="0" aria-label="Fênix" style="--foco: 42% 42%"><img src="img/galeria/07.webp" alt="Fênix com ramos floridos tatuada nas costas inteiras" draggable="false" loading="lazy" decoding="async"></div>
+    <div class="peca" role="listitem" tabindex="0" aria-label="A mãe" style="--foco: 46% 47%"><img src="img/galeria/08.webp" alt="Carta de tarô com mãe e bebê, tatuada no antebraço" draggable="false" loading="lazy" decoding="async"></div>
+    <div class="peca" role="listitem" tabindex="0" aria-label="Demônio" style="--foco: 35% 55%"><img src="img/galeria/09.webp" alt="Demônio com castelo e lua crescente tatuado no braço" draggable="false" loading="lazy" decoding="async"></div>
+    <div class="peca" role="listitem" tabindex="0" aria-label="Touro e flores" style="--foco: 42% 31%"><img src="img/galeria/10.webp" alt="Touro com bússola, flores e borboletas tatuado no antebraço" draggable="false" loading="lazy" decoding="async"></div>
+    <div class="peca" role="listitem" tabindex="0" aria-label="Mulher dragão" style="--foco: 43% 30%"><img src="img/galeria/11.webp" alt="Mulher com corpo de dragão tatuada no braço" draggable="false" loading="lazy" decoding="async"></div>
+    <div class="peca" role="listitem" tabindex="0" aria-label="Arabesco" style="--foco: 45% 39%"><img src="img/galeria/12.webp" alt="Ramo de arabescos com flores tatuado no antebraço" draggable="false" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+
+<!-- Artista: o retrato é uma carta de tarô que vira de frente quando chega na tela.
+     A foto (img/maria.webp) foi girada para ficar em pé e recortada na proporção da janela. -->
+<section class="artista" id="artista" aria-labelledby="artista-titulo">
+  <div class="solto carpa-a" data-f="-26" aria-hidden="true"><img src="img/lago/peixe2.webp" alt="" loading="lazy"></div>
+  <svg class="brilho" style="left: 8%; top: 18%; width: 16px; animation-delay: -2s" viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg>
+  <svg class="brilho" style="left: 90%; top: 22%; width: 18px; animation-delay: -4s" viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg>
+
+  <h2 class="titulo" id="artista-titulo">Artista</h2>
+  <div class="fio" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#estrela"/></svg></div>
+
+  <div class="mesa">
+    <!-- Os ramos ficam fora do .taro: dentro do espaço 3D, a carta passaria por dentro deles ao virar. -->
+    <div class="retrato">
+      <div class="solto ramo-1" data-f="8" aria-hidden="true"><img src="img/lago/ramo-e.webp" alt="" loading="lazy"></div>
+      <div class="solto ramo-2" data-f="8" aria-hidden="true"><img src="img/lago/ramo-d.webp" alt="" loading="lazy"></div>
+      <div class="taro"><div class="vira">
+        <div class="face frente">
+          <img class="gatinho" src="img/lago/gato-tinta.webp" alt="">
+          <div class="janela"><img src="img/maria.webp" width="465" height="640" alt="Retrato da Maria, de franja e cabelo preto, com piercings na boca e uma tatuagem vermelha no colo"></div>
+          <p class="nome"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg>MARIA<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg></p>
+        </div>
+        <div class="face verso" aria-hidden="true"><img src="img/lago/lua.webp" alt=""></div>
+      </div></div>
+    </div>
+    <div class="sobre">
+      <p class="abertura">Oi, eu sou a Maria. Eu desenho cada tatuagem a partir da história de quem vai usar. Você me conta a ideia, eu faço o desenho e a gente ajusta junto.</p>
+      <p>Gosto de bicho, planta, lua e de mulher com cara de carta antiga. Dá pra ver um pouco disso na galeria.</p>
+      <dl>
+        <div><dt>Tatuo desde</dt><dd>2020</dd></div>
+        <div><dt>Atuo em</dt><dd>São Vicente<a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Dr.%20Polydoro%20de%20Oliveira%20Bittencourt%2C%20976%2C%20S%C3%A3o%20Vicente%20-%20SP" target="_blank" rel="noopener">Rua Dr. Polydoro de Oliveira Bittencourt, 976</a></dd></div>
+      </dl>
+      <a class="botao" href="#agendar">Me conta a sua ideia</a>
+    </div>
+  </div>
+</section>
+
+<!-- Agendar horário: a ficha é a própria mensagem. Cada resposta vira um bloco da mensagem do WhatsApp; nada é guardado no site. -->
+<section class="agendar" id="agendar" aria-labelledby="agendar-titulo">
+  <div class="solto carpa-h" data-f="-26" aria-hidden="true"><img src="img/lago/peixe2.webp" alt="" loading="lazy"></div>
+  <div class="solto ramo-h" data-f="10" aria-hidden="true"><img src="img/lago/ramo-d.webp" alt="" loading="lazy"></div>
+  <svg class="brilho" style="left: 12%; top: 16%; width: 16px; animation-delay: -1s" viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg>
+  <svg class="brilho" style="left: 88%; top: 12%; width: 20px; animation-delay: -3s" viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg>
+
+  <h2 class="titulo" id="agendar-titulo">Agendar horário</h2>
+  <div class="fio" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#estrela"/></svg></div>
+
+  <form class="carta" novalidate>
+    <div class="linha">
+      <label for="nome">Oi, meu nome é</label>
+      <textarea id="nome" name="nome" rows="1" autocomplete="given-name" enterkeyhint="next" maxlength="60" placeholder=" "></textarea>
+    </div>
+    <div class="linha">
+      <label for="ideia">Quero tatuar</label>
+      <textarea id="ideia" name="ideia" rows="1" maxlength="1000" placeholder="uma raposa dormindo, com flores" aria-describedby="ideia-conta"></textarea>
+      <p class="conta" id="ideia-conta" hidden></p>
+    </div>
+    <div class="linha">
+      <label for="lugar">Quero nesse local</label>
+      <textarea id="lugar" name="lugar" rows="1" autocomplete="off" enterkeyhint="next" maxlength="160" placeholder="antebraço"></textarea>
+    </div>
+    <div class="linha">
+      <label for="tamanho">Tamanho aproximado</label>
+      <div class="medida"><input id="tamanho" name="tamanho" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" maxlength="5" placeholder="15" aria-describedby="tamanho-cm"><span id="tamanho-cm">centímetros</span></div>
+    </div>
+    <button class="botao" type="submit"><span aria-live="polite">Enviar pelo WhatsApp</span></button>
+    <p class="nota">Nenhum campo é obrigatório, pode chamar direto, se preferir</p>
+  </form>
+</section>
+
+<!-- Dúvidas: a lua de cada pergunta enche quando a resposta abre. -->
+<section class="duvidas" id="duvidas" aria-labelledby="duvidas-titulo">
+  <div class="solto carpa-v" data-f="-26" aria-hidden="true"><img src="img/lago/peixe1.webp" alt="" loading="lazy"></div>
+  <div class="solto ramo-v" data-f="10" aria-hidden="true"><img src="img/lago/ramo-e.webp" alt="" loading="lazy"></div>
+  <svg class="brilho" style="left: 90%; top: 14%; width: 18px; animation-delay: -2s" viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg>
+  <svg class="brilho" style="left: 10%; top: 22%; width: 14px; animation-delay: -4s" viewBox="0 0 24 24" aria-hidden="true"><use href="#estrela"/></svg>
+
+  <h2 class="titulo" id="duvidas-titulo">Dúvidas</h2>
+  <div class="fio" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#estrela"/></svg></div>
+
+  <div class="perguntas">
+    <div class="item">
+      <h3><button type="button" id="p1" aria-expanded="false" aria-controls="r1"><span>Como faço pra agendar?</span><i class="fase" aria-hidden="true"></i></button></h3>
+      <div class="resposta" id="r1" role="region" aria-labelledby="p1"><p>É só preencher a <a href="#agendar">cartinha</a> aqui em cima. O WhatsApp abre com a mensagem pronta, e por lá a gente combina o dia.</p></div>
+    </div>
+    <div class="item">
+      <h3><button type="button" id="p2" aria-expanded="false" aria-controls="r2"><span>Posso levar a minha própria ideia?</span><i class="fase" aria-hidden="true"></i></button></h3>
+      <div class="resposta" id="r2" role="region" aria-labelledby="p2"><p>Pode, é daí que o desenho nasce. Me conta a história por trás dela e, se tiver, manda fotos de referência pelo WhatsApp.</p></div>
+    </div>
+    <div class="item">
+      <h3><button type="button" id="p3" aria-expanded="false" aria-controls="r3"><span>Quanto custa uma tatuagem?</span><i class="fase" aria-hidden="true"></i></button></h3>
+      <div class="resposta" id="r3" role="region" aria-labelledby="p3"><p>Depende do tamanho, do desenho e do lugar do corpo. Com essas informações, eu passo o valor pelo WhatsApp.</p></div>
+    </div>
+    <div class="item">
+      <h3><button type="button" id="p4" aria-expanded="false" aria-controls="r4"><span>Dói muito?</span><i class="fase" aria-hidden="true"></i></button></h3>
+      <div class="resposta" id="r4" role="region" aria-labelledby="p4"><p>Varia de pessoa pra pessoa e muda bastante com o lugar. Costela, pé e parte de dentro do braço costumam doer mais. Coxa e parte de fora do braço costumam ser mais tranquilas.</p></div>
+    </div>
+    <div class="item">
+      <h3><button type="button" id="p5" aria-expanded="false" aria-controls="r5"><span>Como me preparo pro dia?</span><i class="fase" aria-hidden="true"></i></button></h3>
+      <div class="resposta" id="r5" role="region" aria-labelledby="p5"><p>Durma bem, coma antes de vir, beba água e evite álcool na véspera. Se você tem alergia, usa algum remédio ou está grávida, me avisa antes de marcar.</p></div>
+    </div>
+    <div class="item">
+      <h3><button type="button" id="p6" aria-expanded="false" aria-controls="r6"><span>Como cuido da tatuagem depois?</span><i class="fase" aria-hidden="true"></i></button></h3>
+      <div class="resposta" id="r6" role="region" aria-labelledby="p6"><p>Lave com sabonete neutro, não coce e não arranque as casquinhas. Sol, mar e piscina ficam pra depois que cicatrizar. Se algo parecer estranho, procure um médico.</p></div>
+    </div>
+  </div>
+
+  <div class="fim">
+    <p>Ficou com outra dúvida?</p>
+    <!-- O número da Mar.i.art mora só aqui (55, DDD e telefone): a ficha de agendamento lê deste link. -->
+    <a class="botao zap" href="https://api.whatsapp.com/send?phone=5513992104057&amp;text=Oi!%20Vi%20o%20seu%20site%20e%20fiquei%20com%20uma%20d%C3%BAvida.%20%F0%9F%8C%99" target="_blank" rel="noopener">Me chama no WhatsApp</a>
+    <a class="volta" href="#inicio"><img src="img/lago/gato-bege.webp" width="372" height="417" alt="" loading="lazy"><span>Voltar ao início</span></a>
+  </div>
+</section>
+
+</div>
+
+<script>
+(() => {
+  const PROPORCAO = 3 / 5; // a peça aberta tem a mesma proporção da foto, então nada é cortado
+  const grade = document.querySelector('.grade');
+  const pecas = [...grade.children];
+  let ativa = -1;
+
+  const colunas = () => Number(getComputedStyle(grade).getPropertyValue('--colunas'));
+  // A soma das trilhas é sempre n: assim a transição sai de "1fr" sem saltos.
+  const trilhas = (n, i, aberta) => Array.from({ length: n }, (_, k) => (i < 0 ? 1 : k === i ? aberta : (n - aberta) / (n - 1)).toFixed(4) + 'fr').join(' ');
+
+  function abrir(i) {
+    ativa = i;
+    const c = colunas(), l = Math.ceil(pecas.length / c);
+    const vao = parseFloat(getComputedStyle(grade).columnGap);
+    const largura = grade.clientWidth - vao * (c - 1), altura = grade.clientHeight - vao * (l - 1);
+    const alturaAberta = altura * (l > 2 ? .52 : .72);
+    grade.style.gridTemplateColumns = trilhas(c, i < 0 ? -1 : i % c, alturaAberta * PROPORCAO / largura * c);
+    grade.style.gridTemplateRows = trilhas(l, i < 0 ? -1 : Math.floor(i / c), alturaAberta / altura * l);
+    pecas.forEach((p, k) => p.classList.toggle('aberta', k === i));
+  }
+
+  pecas.forEach((peca, i) => {
+    peca.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') abrir(i); });
+    peca.addEventListener('focus', () => { if (peca.matches(':focus-visible')) abrir(i); });
+    // No toque, "pointerup" só chega quando foi um toque de verdade, não uma rolagem.
+    peca.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') abrir(ativa === i ? -1 : i); });
+    peca.addEventListener('keydown', e => {
+      const c = colunas();
+      const passo = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: c, ArrowUp: -c }[e.key];
+      if (!passo || !pecas[i + passo]) return;
+      e.preventDefault();
+      pecas[i + passo].focus();
+    });
+  });
+  grade.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') abrir(-1); });
+  grade.addEventListener('focusout', e => { if (!grade.contains(e.relatedTarget)) abrir(-1); });
+  addEventListener('resize', () => { if (ativa >= 0) abrir(-1); });
+  matchMedia('(max-width: 767px)').addEventListener('change', () => abrir(-1));
+})();
+
+// A ficha vira a mensagem do WhatsApp.
+(() => {
+  const WHATSAPP = new URL(document.querySelector('.zap').href).searchParams.get('phone');
+  let espera;
+  const ficha = document.querySelector('.carta'), { nome, ideia, lugar, tamanho } = ficha.elements;
+
+  // Os campos crescem com o texto. Quem mede é uma cópia invisível, para a página não pular a cada letra.
+  const campos = [...ficha.querySelectorAll('textarea')];
+  const medidor = document.createElement('textarea');
+  medidor.className = 'medidor'; medidor.rows = 1; medidor.tabIndex = -1; medidor.setAttribute('aria-hidden', 'true');
+  ficha.append(medidor);
+  function crescer(campo) {
+    const teto = parseFloat(getComputedStyle(campo).maxHeight) || Infinity;
+    medidor.style.width = campo.offsetWidth + 'px';
+    medidor.value = campo.value || campo.placeholder;
+    const altura = medidor.scrollHeight + 1; // + a linha de baixo
+    campo.style.height = altura + 'px';
+    campo.classList.toggle('cheio', altura > teto);
+    if (altura <= teto) campo.scrollTop = 0;
+  }
+  const crescerTodos = () => campos.forEach(crescer);
+  addEventListener('resize', crescerTodos);
+  document.fonts.ready.then(crescerTodos);
+
+  const conta = document.getElementById('ideia-conta');
+  for (const c of campos) {
+    c.addEventListener('input', () => {
+      // Só a ideia tem parágrafos; nos outros, a quebra colada vira espaço.
+      if (c !== ideia && /\n/.test(c.value)) c.value = c.value.replace(/\s*\n\s*/g, ' ');
+      crescer(c);
+    });
+    if (c !== ideia) c.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' || e.isComposing) return;
+      e.preventDefault();
+      const ordem = [...ficha.elements].filter(x => x !== medidor);
+      ordem[ordem.indexOf(c) + 1].focus();
+    });
+  }
+  // Com texto rolado para cima, a primeira linha some aos poucos em vez de aparecer cortada.
+  ideia.addEventListener('scroll', () => ideia.classList.toggle('rolado', ideia.scrollTop > 4));
+  ideia.addEventListener('input', () => {
+    const resta = ideia.maxLength - ideia.value.length;
+    conta.hidden = resta > 150;
+    conta.textContent = resta > 1 ? `Cabem mais ${resta} caracteres.` : resta ? 'Cabe mais 1 caractere.' : 'O espaço acabou. O resto você conta no WhatsApp.';
+  });
+
+  // Tamanho em centímetros: só número, com vírgula se precisar.
+  tamanho.addEventListener('input', () => { tamanho.value = tamanho.value.replace(/[^\d.,]/g, ''); });
+
+  ficha.addEventListener('submit', e => {
+    e.preventDefault();
+    // Um bloco por resposta; o que ficou em branco não aparece. Asterisco é negrito no WhatsApp.
+    const maiuscula = v => v.charAt(0).toUpperCase() + v.slice(1);
+    const blocos = [
+      ['🎨 *Quero tatuar*', ideia.value], ['📍 *Lugar do corpo*', lugar.value],
+      ['📏 *Tamanho aproximado*', parseFloat(tamanho.value.replace(',', '.')) > 0 ? tamanho.value + ' cm' : ''],
+    ].filter(([, v]) => v.trim()).map(([titulo, v]) => `${titulo}\n${maiuscula(v.trim().replace(/\n{3,}/g, '\n\n'))}`);
+    const quem = nome.value.trim();
+    const saudacao = quem ? `Oi, meu nome é *${quem}*! 🌙` : 'Oi! 🌙';
+    // Nada além do nome: a mensagem ainda diz a que veio.
+    if (!blocos.length) blocos.push('Vi o seu site e quero fazer uma tatuagem.');
+    const mensagem = [saudacao, ...blocos].join('\n\n');
+    // Endereço completo em vez do wa.me: o redirecionamento do wa.me pode estragar os emojis.
+    window.open(`https://api.whatsapp.com/send?phone=${WHATSAPP}&text=${encodeURIComponent(mensagem)}`, '_blank', 'noopener');
+    // O botão confirma o clique enquanto a outra aba carrega.
+    const rotulo = ficha.querySelector('.botao span');
+    rotulo.textContent = 'Abrindo o WhatsApp...';
+    clearTimeout(espera);
+    espera = setTimeout(() => { rotulo.textContent = 'Enviar pelo WhatsApp'; }, 3000);
+  });
+})();
+
+// Dúvidas: só uma aberta por vez, e a página não sai do lugar.
+(() => {
+  const lista = document.querySelector('.perguntas'), botoes = [...lista.querySelectorAll('button')];
+  const resposta = b => document.getElementById(b.getAttribute('aria-controls'));
+  const altura = b => resposta(b).firstElementChild.scrollHeight;
+
+  // A lista já guarda o espaço da maior resposta: trocar de pergunta não muda o tamanho da página nem empurra o que vem depois.
+  function reservar() {
+    lista.style.minHeight = botoes.reduce((s, b) => s + b.offsetHeight + 1, 0) + Math.max(...botoes.map(altura)) + 'px';
+  }
+  addEventListener('resize', reservar);
+  document.fonts.ready.then(reservar);
+
+  for (const b of botoes) b.addEventListener('click', () => {
+    const antes = botoes.findIndex(x => x.getAttribute('aria-expanded') === 'true'), eu = botoes.indexOf(b), abrir = antes !== eu;
+    // Só rola se, com a de cima fechando, a pergunta clicada fosse parar fora da tela.
+    const topo = b.getBoundingClientRect().top - (antes >= 0 && antes < eu ? altura(botoes[antes]) : 0);
+    botoes.forEach(x => x.setAttribute('aria-expanded', x === b && abrir));
+    if (abrir && topo < 16) scrollBy({ top: topo - 16 });
+  });
+})();
+
+// Cada elemento emerge da água quando chega na tela, uma vez só.
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const chegou = (vistos, olho) => {
+    vistos.filter(v => v.isIntersecting).forEach((v, i) => {
+      const e = v.target;
+      olho.unobserve(e);
+      e.style.setProperty('--vez', i);
+      e.classList.replace('submerso', 'emerge');
+      e.addEventListener('animationend', f => { if (f.target === e) e.classList.remove('emerge'); });
+    });
+  };
+  const observar = (seletor, opcoes) => {
+    const olho = new IntersectionObserver(chegou, opcoes);
+    for (const e of document.querySelectorAll(seletor)) { e.classList.add('submerso'); olho.observe(e); }
+  };
+  observar('.titulo, .fio, .peca, .sobre > *, .linha, .carta .botao, .nota, .item, .fim > *', { rootMargin: '0px 0px -6% 0px' });
+  // A carta espera estar quase metade na tela, senão viraria antes de alguém ver.
+  observar('.retrato', { threshold: .45 });
+})();
+
+// O cursor é o reflexo da lua: a luz vai com ele, a água ondula e as carpas se afastam de leve.
+(() => {
+  const luz = document.querySelector('.luz'), tela = document.querySelector('.agua canvas'), ctx = tela.getContext('2d');
+  const soltos = [...document.querySelectorAll('.solto')], taro = document.querySelector('.taro');
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)');
+  let ondas = [], ultima = 0, sozinha = 0, limpa = true;
+  // As ondas guardam a posição na página, para rolarem junto com ela.
+  const onda = (x, y) => ondas.push({ x, y: y + scrollY, t: performance.now() });
+
+  addEventListener('pointermove', e => {
+    if (calmo.matches || e.pointerType !== 'mouse') return;
+    const x = e.clientX, y = e.clientY;
+    luz.style.translate = `${x - innerWidth / 2}px ${y - innerHeight * .45}px`;
+    for (const s of soltos) s.style.translate = `${(x / innerWidth - .5) * s.dataset.f}px ${(y / innerHeight - .5) * s.dataset.f}px`;
+    taro.style.setProperty('--ry', (x / innerWidth - .5) * 14 + 'deg');
+    taro.style.setProperty('--rx', (y / innerHeight - .5) * -10 + 'deg');
+    if (e.timeStamp - ultima > 260) { ultima = e.timeStamp; onda(x, y); }
+  });
+  // No toque, cada toque é uma gota.
+  addEventListener('pointerdown', e => { if (!calmo.matches && e.pointerType !== 'mouse') onda(e.clientX, e.clientY); });
+
+  function quadro(t) {
+    requestAnimationFrame(quadro);
+    if (calmo.matches) ondas = [];
+    const w = tela.clientWidth, h = tela.clientHeight, d = Math.min(devicePixelRatio, 2);
+    if (!calmo.matches && t - sozinha > 2600) { sozinha = t; onda(w * (Math.random() < .5 ? .12 : .88), h * (.3 + Math.random() * .5)); }
+    ondas = ondas.filter(o => t - o.t < 3400);
+    if (!ondas.length && limpa) return;
+    limpa = !ondas.length;
+    if (tela.width !== Math.round(w * d) || tela.height !== Math.round(h * d)) { tela.width = Math.round(w * d); tela.height = Math.round(h * d); }
+    ctx.setTransform(d, 0, 0, d, 0, 0); ctx.clearRect(0, 0, w, h);
+    for (const o of ondas) for (let i = 0; i < 3; i++) {
+      const k = (t - o.t - i * 320) / 2700;
+      if (k <= 0 || k >= 1) continue;
+      ctx.strokeStyle = `rgba(236, 220, 195, ${.26 * (1 - k) ** 2})`;
+      ctx.beginPath(); ctx.ellipse(o.x, o.y - scrollY, 150 * k, 62 * k, 0, 0, 7); ctx.stroke();
+    }
+  }
+  requestAnimationFrame(quadro);
+})();
+</script>
+
+</body>
+</html>
